@@ -1,6 +1,6 @@
 # ArtNest: An e-commerce platform for artists
 
-<img src="images/Logo.png" alt="ArtNest Logo" width="80" />
+<img src="images/Logo.jpg" alt="ArtNest Logo" width="80" />
 
 Welcome to the **ArtNest** wiki!  
 This platform is designed to help artists showcase and sell their works easily.
