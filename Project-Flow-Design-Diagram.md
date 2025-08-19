@@ -1,6 +1,6 @@
 # ArtNest: An e-commerce platform for artists
 
-<img src="images/logo.png" alt="ArtNest Logo" width="80" />
+<img src="images/Logo.png" alt="ArtNest Logo" width="80" />
 
 Welcome to the **ArtNest** wiki!  
 This platform is designed to help artists showcase and sell their works easily.
@@ -11,7 +11,7 @@ To contribute, clone this wiki repository and edit the pages.
 
 ## Team Members
 | Name | Roll | 
-|---|---|---|
+|---|---|
 | Asma-Ul-Husna Oishee | 363 |
 | Maryam Zaina | 372 |
 | Nahida Akther Reshmi | 365 | 
