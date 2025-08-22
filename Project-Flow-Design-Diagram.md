@@ -77,3 +77,8 @@ The system generates **detailed reports** on sales, popular categories, and over
 Built-in communication tool for **artists, buyers, and administrators** to interact, ensuring smooth coordination and better user experience.  
 
 ---
+## Use Case Diagram
+> Visual representation of the ArtNest platform use cases
+
+![Use Case Diagram](images/UseCase/use_case.jpg)
+
